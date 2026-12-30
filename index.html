@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sheru Downloader – Save Public Videos &amp; Audio</title>
+    <meta
+      name="description"
+      content="Save public videos and audio from Instagram, Facebook, X, TikTok, Vimeo, and Dailymotion in MP4 or M4A. Fast, free, mobile-friendly, and no login required."
+    />
+    <meta
+      name="keywords"
+      content="Sheru Downloader, Instagram video saver, Facebook video downloader, X video saver, TikTok video downloader, Vimeo downloader, MP4 audio saver"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0C1017" id="meta-theme-color" />
+
+    <!-- OpenGraph / Social Share -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sheru Downloader" />
+    <meta property="og:title" content="Sheru Downloader – Save Public Videos &amp; Audio" />
+    <meta
+      property="og:description"
+      content="Save public videos and audio from Instagram, Facebook, X, TikTok, Vimeo, and Dailymotion in clean MP4 or audio formats with no login."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sheru Downloader – Save Public Videos &amp; Audio" />
+    <meta
+      name="twitter:description"
+      content="Save public videos and audio from Instagram, Facebook, X, TikTok, Vimeo, and Dailymotion in clean MP4 or audio formats with no login."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before hydration -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sheru-theme');
+          var isDark = saved === 'light' ? false : true;
+          document.documentElement.classList.toggle('dark', isDark);
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', isDark ? '#0C1017' : '#F6F7F9');
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data: WebApplication + FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Sheru Downloader",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "description": "Fast, free web tool to inspect and save public videos and audio from Instagram, Facebook, X, TikTok, Vimeo, Dailymotion, and direct MP4 links without login.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Sheru Downloader free and do I need to log in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, it is free to use without any account, signup, or social media password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which websites work with Sheru Downloader?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Public links from Instagram, Facebook, X, TikTok, Vimeo, Dailymotion, and direct MP4 or MP3 URLs are supported."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is my recent history stored?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "History stays strictly inside your own browser using localStorage and can be cleared at any time."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

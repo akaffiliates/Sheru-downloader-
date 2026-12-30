@@ -1,0 +1,6 @@
+{
+  "name": "Sheru Downloader",
+  "description": "Fast, free video and audio saver for public Instagram, Facebook, X, TikTok, Vimeo, and Dailymotion links with dark mode and privacy-first design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
